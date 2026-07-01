@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Safe Job Copilot</title>
+    <meta name="description" content="Human-reviewed job-fit scoring and application pack generator." />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <strong>Safe Job Copilot</strong>
+        <span>Fit score, evidence, and manual application pack</span>
+      </div>
+      <div class="top-stat">
+        <span>Fit score</span>
+        <strong id="fitScore">--</strong>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="input-panel">
+        <div class="section-head">
+          <span>Inputs</span>
+          <strong>Profile and job</strong>
+        </div>
+        <form id="jobForm" class="job-form">
+          <label>
+            <span>Profile evidence</span>
+            <textarea id="profile" rows="8">AI automation freelancer with GitHub portfolio in model evaluation, red teaming, video workflow QA, voice-agent QA, Python evaluation harnesses, creator intelligence, and safe application copilot tools.</textarea>
+          </label>
+          <label>
+            <span>Job post</span>
+            <textarea id="job" rows="8">Looking for an AI trainer / model evaluator with experience in tool-use workflows, Python, red teaming, video evaluation, rubric QA, and clear written feedback. Bonus: agent workflows and creator tools.</textarea>
+          </label>
+          <button class="primary" type="submit">Build application pack</button>
+        </form>
+      </section>
+
+      <section class="summary-panel">
+        <div class="section-head">
+          <span>Decision</span>
+          <strong id="decisionLabel">Waiting</strong>
+        </div>
+        <div id="summaryBox" class="summary-box">
+          <strong>No pack yet</strong>
+          <p>Run the copilot to score the job against real evidence.</p>
+        </div>
+        <div class="metric-grid">
+          <article>
+            <span>Matched</span>
+            <strong id="matchedCount">0</strong>
+          </article>
+          <article>
+            <span>Missing</span>
+            <strong id="missingCount">0</strong>
+          </article>
+          <article>
+            <span>Checklist</span>
+            <strong id="checklistCount">0</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="table-panel wide">
+        <div class="section-head">
+          <span>Evidence table</span>
+          <strong id="tableCount">0 rows</strong>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Skill</th>
+                <th>Status</th>
+                <th>Evidence</th>
+                <th>Application wording</th>
+              </tr>
+            </thead>
+            <tbody id="evidenceRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="copy-panel">
+        <div class="section-head">
+          <span>CV bullets</span>
+          <strong id="bulletCount">0</strong>
+        </div>
+        <div id="bulletList" class="card-list"></div>
+      </section>
+
+      <section class="apply-panel">
+        <div class="section-head">
+          <span>Manual apply checklist</span>
+          <strong id="applyCount">0</strong>
+        </div>
+        <div id="applyList" class="card-list"></div>
+      </section>
+
+      <section class="letter-panel wide">
+        <div class="section-head">
+          <span>Cover note</span>
+          <strong>Copy</strong>
+        </div>
+        <textarea id="coverNote" rows="10" readonly></textarea>
+      </section>
+    </main>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

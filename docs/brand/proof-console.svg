@@ -1,0 +1,11 @@
+<svg width="1280" height="280" viewBox="0 0 1280 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Safe Job Copilot proof console</title>
+  <desc id="desc">Code-native proof banner for Safe Job Copilot.</desc>
+  <style>@keyframes blink{50%{opacity:.25}}.b{animation:blink 1.8s infinite}</style>
+  <rect width="1280" height="280" fill="#11131A"/>
+  <rect x="72" y="48" width="1136" height="184" rx="14" fill="#18202B" stroke="#3F566C" stroke-width="2"/>
+  <text x="112" y="104" fill="#FFD166" font-family="JetBrains Mono, Menlo, monospace" font-size="20" font-weight="700">application_pack.verify()</text>
+  <text x="112" y="158" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">human-reviewed automation with evidence tables</text>
+  <text x="112" y="206" fill="#DDE6EF" font-family="JetBrains Mono, Menlo, monospace" font-size="22">fit score - CV bullets - cover note - manual checklist</text>
+  <circle class="b" cx="1138" cy="92" r="11" fill="#FFD166"/>
+</svg>

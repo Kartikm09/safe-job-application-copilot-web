@@ -1,0 +1,10 @@
+{
+  "name": "safe-job-application-copilot-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 3048",
+    "check": "node --check app.js"
+  }
+}
